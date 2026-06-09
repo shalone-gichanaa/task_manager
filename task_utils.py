@@ -59,5 +59,5 @@ def calculate_progress(tasks=tasks):
     completed = sum(1 for t in tasks if t["completed"])
     total = len(tasks)
     progress = (completed / total) * 100
-    print(progress)
-    return progress
+    
+    return progress  # Update
